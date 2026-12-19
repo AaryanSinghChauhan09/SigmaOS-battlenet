@@ -1,6 +1,6 @@
 ---
 name: sigmaos-battlenet-maintenance
-description: Maintain SigmaOS-battlenet (sigmaos): Battle.net client launcher.
+description: "Maintain SigmaOS-battlenet (sigmaos): Battle.net client launcher."
 ---
 
 # SigmaOS-battlenet Maintenance & Parity Skill
