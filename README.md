@@ -7,6 +7,17 @@
 - **Tests:** `tests/` present
 - **Provides:** `battlenet_launcher`
 
+## CLI
+
+```
+sigmaos-battlenet — SigmaOS Battle.net client launcher
+
+Usage: sigmaos-battlenet [app-args...]
+
+Candidates (first available wins): battle.net:battlenet
+Set SIGMAOS_BATTLENET_APPS="app1:app2" to override.
+```
+
 ## Next milestone
 
 desktop integration
