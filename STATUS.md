@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  battlenet_launcher
+- Provides:  `battlenet_launcher`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
